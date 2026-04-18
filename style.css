@@ -1,0 +1,92 @@
+body {
+    background-image: linear-gradient(to right, rgb(217, 162, 153), rgb(220, 197, 178), rgb(240, 228, 211, 0.3), rgb(250, 247, 243, 0.1)), url(https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTR8fHJlc3RhdXJhbnQlMjBmb29kfGVufDB8fDB8fHww);
+    background-repeat: no-repeat;
+    background-position: right;
+    height: 100vh;    
+}
+
+.container {
+    background-color: rgb(250, 247, 243);
+    width: 620px;
+    height: 750px;
+    padding: 20px;
+    margin: 20px;
+    margin-top: 50px;
+    margin-left: 70px;
+    border-radius: 40px;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+h1 {
+    align-self: center;
+    font-family: "Monoton", sans-serif;
+    color: rgb(217, 162, 153);
+    font-size: 50px;
+}
+
+p {
+    font-family: "Amarante", serif;
+    color: rgb(217, 162, 153);
+    font-size: 20px;
+}
+
+h4 {
+    font-family: "Amarante", serif;
+    font-size: 20px;
+}
+
+input {
+    font-family: "Amarante", serif;
+    color: rgb(217, 162, 153);
+    font-size: 15px;
+    padding: 5px;
+}
+
+.addTip {
+    font-family: "Amarante", serif;
+    font-size: 15px;
+    padding: 5px;
+    background-color: rgb(193, 183, 169);
+    color: rgb(250, 247, 243);
+    border-radius: 10px;
+    border: none;
+}
+
+#tip {
+    font-family: "Amarante", serif;
+    display: none;
+}
+
+.btn {
+    font-family: "Amarante", serif;
+    font-size: 15px;
+    margin-top: 10px;
+    background-color: rgb(162, 145, 131);
+    color: rgb(250, 247, 243);
+    padding: 5px;
+    border: none;
+    border-radius: 10px;
+}
+
+.block {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.billSplit, .totalTip, .totalAmount {
+    background-color: rgb(217, 162, 153);
+    font-family: "Amarante", serif;
+    margin: 18px;
+    padding: 18px;
+    border-radius: 10px;
+    border: 1px solid black;
+    color: rgb(250, 247, 243);
+    margin-top: 40px;
+}
